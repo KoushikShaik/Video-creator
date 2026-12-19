@@ -1,6 +1,0 @@
-[
-{"category":"render_runtime_selection","subject":"Composition runtime","selected":"hyperframes","options_considered":["hyperframes","remotion","ffmpeg"],"rationale":"Real 3D Three.js diorama with continuous camera; user approved HyperFrames after both were presented.","composition_mode":"atelier"},
-{"category":"voice_selection","subject":"Narration TTS provider","selected":"edge_tts en-US-AndrewNeural +4% rate","options_considered":["edge_tts","piper_tts","gemini_tts"],"rationale":"Zero cost, no key, natural male English voice, word timings included."},
-{"category":"music_selection","subject":"Background music","selected":"locally synthesized ambient bed with music-box arpeggio and clock ticks, sidechain-ducked","rationale":"No free music API available; zero cost."},
-{"category":"approval_policy","subject":"Proposal approval","selected":"user approved story, Part 1 plan and HyperFrames in chat","rationale":"Approval covered the proposal gate only."}
-]

@@ -1,0 +1,6 @@
+[
+{"category":"story_selection","subject":"Series base story","selected":"Green Children of Woolpit (medieval English record)","options_considered":["Woolpit","Bakunawa","Tsukumogami"],"rationale":"User asked for an unknown real story; user approved Woolpit and the characters."},
+{"category":"render_runtime_selection","subject":"Composition runtime","selected":"hyperframes (atelier, Three.js)","options_considered":["hyperframes","remotion","ffmpeg"],"rationale":"User chose HyperFrames earlier in the session for this stack and did not change it; carried over, not re-asked."},
+{"category":"voice_selection","subject":"Narration TTS provider","selected":"edge_tts: narrator en-US-AndrewNeural, Veya en-US-AnaNeural, Tolo en-GB-MaisieNeural","rationale":"Free, no key; separate voices for character lines."},
+{"category":"music_selection","subject":"Background music","selected":"locally synthesized: minor twilight pad to major daylight pad at the flash cut, sidechain-ducked","rationale":"Zero cost."}
+]
