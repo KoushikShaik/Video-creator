@@ -18,3 +18,7 @@ watchfiles>=0.21
 
 websockets>=14.0       # Eleven v4 Turbo and realtime audio transports
 pythainlp>=5.0         # Thai word segmentation for karaoke captions
+
+# Free stack: Edge TTS voice-over + local Whisper transcription
+edge-tts>=7.0
+faster-whisper>=1.0

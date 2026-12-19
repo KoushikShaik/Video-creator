@@ -1,0 +1,86 @@
+identity:
+  name: "Flow Trace"
+  category: motion-graphics
+  mood: curious, clear, satisfying, "follow the thing from end to end"
+  pace: moderate
+  best_for: "How-things-work explainers for Reels/Shorts where something travels through a system: electricity, water, money, data, food, packages, blood, signals, supply chains"
+
+visual_language:
+  color_palette:
+    primary: ["#FFB547", "#4FE3FF"]        # amber = the thing being traced, cyan = its secondary state
+    accent: ["#FF4FA3", "#5CF2A0"]
+    background: "#0E0C33"                  # deep indigo night diorama (house look for explained_in_60sec)
+    text: "#F6F1FF"
+    muted: "#6F6AA8"
+  composition: "one continuous camera move through a diorama; subject centered on x=540, flow line leads the eye; shell objects drawn in muted tones so the glowing flow is always the brightest thing"
+  texture: "low-poly or isometric flat shading, soft contact shadows, glow on the flow line only"
+
+typography:
+  headings:
+    font: "Segoe UI Black"
+    weight: 900
+    tracking: "0.02em"
+  body:
+    font: "Segoe UI Black"
+    weight: 800
+    line_height: 1.15
+  stat_card:
+    font: "Segoe UI Black"
+    weight: 900
+    size_multiplier: 3.0
+  scale_system: "perfect_fourth"
+  weight_matrix:
+    title: 900
+    heading: 900
+    body: 800
+    caption: 800
+
+motion:
+  transitions: [continuous-camera, parallax, x-ray-fade]
+  animation_style: "eased camera waypoints (easeInOut cubic); labels pop with spring(damping 12); flow pulses travel along an SVG path with a fading trail"
+  pacing_rules:
+    min_scene_hold_seconds: 4
+    max_scene_hold_seconds: 8
+    text_card_hold_seconds: 1.5
+    stat_card_hold_seconds: 2.0
+    transition_duration_seconds: 0.1
+  entrance: "label chip scales 0.6 -> 1.05 -> 1.0 at the moment the narration names the part"
+  exit: "label fades after ~1.5s"
+
+audio:
+  voice_style: "warm, curious male storyteller, natural pace, slight smile"
+  music_mood: "soft pulsing lo-fi, low in the mix"
+  music_volume: 0.15
+  sfx_style: "soft whoosh at each camera waypoint, subtle electric/liquid hum matching the flow; optional, local synthesis only"
+  ducking_threshold_db: -6
+
+asset_generation:
+  image_prompt_prefix: "isometric low-poly diorama, flat shading, night scene, soft rim light, "
+  image_negative_prompt: "photorealistic people, text, logos, trademarks, busy background"
+  diagram_style: "cutaway/x-ray: outer shell fades to 15 percent opacity to reveal internals, glowing flow line through them"
+  consistency_anchors:
+    - "Amber glow is always the thing being traced"
+    - "Indigo night background in every scene"
+    - "Exactly one label chip on screen at a time, max 3 words, ALL CAPS"
+    - "Watermark @explained_in_60sec centered top, captions bottom"
+
+overlays:
+  key_term:
+    bg: "#1A1550"
+    text: "#FFB547"
+    radius: 24
+  stat_card:
+    bg: "#1A1550"
+    border: "#4FE3FF"
+    radius: 24
+
+quality_rules:
+  - "The video is one journey: every narration line is one stage, in physical order from source to the viewer's hands (or the reverse, never shuffled)"
+  - "Open on the viewer's own everyday end of the journey (the phone, the tap, the bill), then pull back to trace it"
+  - "The camera moves the whole time; no static hold longer than 1.5 seconds"
+  - "At most one label chip on screen, 3 words or fewer, appearing when the narration says that word"
+  - "Glowing flow is the brightest element in every frame; shells are muted"
+  - "Close the loop: finish back at the opening object with the flow arriving"
+  - "Never copy another creator's footage, script, branding, in-scene signage or exact topic; borrow the technique only"
+  - "Total length under 55 seconds for the explained_in_60sec account"
+  - "Every factual claim sourced and written to sources.md"

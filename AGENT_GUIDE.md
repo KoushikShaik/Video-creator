@@ -646,6 +646,9 @@ Tool rules:
 | `clean-professional` | Corporate, educational, SaaS |
 | `premium-minimalist` | Investor updates, expert explainers, product narratives |
 | `flat-motion-graphics` | Social media, TikTok, startups |
+| `flow-trace` | How-things-work journeys (electricity, water, money, data): one continuous camera follows a glowing flow through a night diorama. Read `skills/creative/flow-trace-explainer.md`; zero-cost Remotion atelier recipe |
+| `three-character-explainer` (creative skill, not a YAML playbook) | House style for explained_in_60sec: real 3D Three.js diorama via HyperFrames with a glowing flow, 3D characters and a realistic daylight look. Read `skills/creative/three-character-explainer.md`; Telugu/English alternate days |
+| `gt-sekai-explainer-style` (creative skill, not a YAML playbook) | Single-camera 3D "build it in front of you" explainer with a story/HUD layer, distilled from @gtexplains and @n_sekai_nken_en. Read `skills/creative/gt-sekai-explainer-style.md`; free stack in `docs/free-video-stack.md` (HyperFrames + FFmpeg + Whisper + Edge TTS) |
 | `minimalist-diagram` | Technical deep-dives, architecture |
 | `anime-ghibli` | Narrative animations, nature-themed stories, emotional storytelling, fantasy visuals |
 | `ink-sketch` (Ink Theater) | Hand-drawn ink-on-white doodle animation; a character that draws itself, walks, dances; contraption explainers. **Style id, not a YAML playbook** — there is no `styles/ink-sketch.yaml`; route through `skills/creative/ink-theater.md` |
